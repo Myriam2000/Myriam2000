@@ -50,7 +50,7 @@ A plug-and-play dashboard that connects to an existing PostgreSQL database — F
 
 ## 📫 Contact
 
-<a href="https://www.linkedin.com/in/TON-LIEN-ICI">
+<a href="https://www.linkedin.com/in/myriam-bouchiba/">
 <img src="https://img.shields.io/badge/LinkedIn-7B3F91?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
